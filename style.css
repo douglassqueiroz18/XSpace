@@ -1,0 +1,87 @@
+
+    :root {
+      --bg: #000000;
+      --orange: #ff7a18;
+      --orange-dark: #e65100;
+      --white: #ffffff;
+      --gray: #bfbfbf;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 420px;
+      width: 100%;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      max-width: 180px;
+      margin: 0 auto 24px;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: var(--gray);
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 122, 24, 0.35);
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--orange);
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.75rem;
+      color: #666;
+    }
+.insta-video {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+.instagram-media {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
